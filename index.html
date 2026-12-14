@@ -3,25 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mahanth Yalla - Resume</title>
+    <title>Mahanth Yalla | CV &amp; Resume (Machine Learning Engineer)</title>
+    <meta name="description" content="CV of Mahanth Yalla: Machine Learning Engineer at Cerebras Systems (LLM evaluation and inference), M.Tech AI from IISc Bengaluru, pre-trained LLMs up to 1B parameters.">
+    <meta name="author" content="Mahanth Yalla">
+    <link rel="canonical" href="https://mahanthyalla.in/resume/">
+    <meta property="og:title" content="Mahanth Yalla | CV &amp; Resume (Machine Learning Engineer)">
+    <meta property="og:description" content="CV of Mahanth Yalla: Machine Learning Engineer at Cerebras Systems, M.Tech (AI) IISc Bengaluru.">
+    <meta property="og:url" content="https://mahanthyalla.in/resume/">
+    <meta property="og:type" content="profile">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <div class="actions">
+        <a class="action-btn" href="https://mahanthyalla.in/" title="Back to Home">← Home</a>
         <button id="theme-toggle" title="Toggle Dark/Light Mode">🌙</button>
-        <!-- <button id="print-btn" title="Print Resume">🖨️</button> -->
-        <button id="download-btn" title="Download as PDF">
-            <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/icons/download.svg" alt="Download" style="width:1em;height:1em;vertical-align:middle;">
-            PDF
-        </button>
+        <a id="print-btn" class="action-btn" href="Mahanth_Yalla_MLE_MTechAI_IISc_CV_Public.pdf" download="Mahanth_Yalla_MLE_CV.pdf" title="Download Synced PDF CV">🖨️ PDF</a>
     </div>
 
     <main id="resume-content" class="container">
-        
+        <h1>Mahanth Yalla</h1>
+        <p>Machine Learning Engineer · M.Tech (AI), IISc Bengaluru</p>
+        <p><a href="https://mahanthyalla.in/" target="_blank" rel="noreferrer">mahanthyalla.in</a> · <a href="https://www.linkedin.com/in/mahanth-maha" target="_blank" rel="noreferrer">LinkedIn</a> · <a href="https://github.com/Mahanth-Maha" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://huggingface.co/myalla" target="_blank" rel="noreferrer">Hugging Face</a> · <a href="https://mahanthyalla.in/resume/Mahanth_Yalla_MLE_MTechAI_IISc_CV_Public.pdf" target="_blank" rel="noreferrer">CV PDF</a></p>
+        <h3>Experience</h3>
+        <p><strong>Cerebras Systems</strong>, Member of Technical Staff – I (Applied ML) | Bengaluru <em>Aug 2026 – Present</em></p>
+        <ul>
+          <li>Brought up <strong>LLM evaluation</strong> in our <strong>EvalScope</strong> harness: reviewed ~50 eval papers, proposed 8 <strong>benchmarks for LLMs</strong>, added <strong>agentic</strong>, <strong>tool-calling</strong>, <strong>multimodal</strong> and <strong>speech</strong> benchmarks (BFCL, τ-bench, BrowseComp, Toolathlon, OmniDocBench, HLE, ScreenSpot-Pro, LibriSpeech), with <strong>LLM-as-judge</strong> scorers where needed and <strong>licence checks</strong> for every benchmark.</li>
+          <li>Built <strong>numerical-parity checks</strong> (token-level <strong>KL divergence</strong> and regression suites) comparing Cerebras endpoints with <strong>GPU references</strong> served by <strong>vLLM</strong> and <strong>SGLang</strong> before launches, so that model quality on Cerebras hardware matches GPU runs.</li>
+          <li>Made the parity checks work for <strong>vision-language models</strong> by fixing image-input replay across vLLM, SGLang and Cerebras endpoints, fixed a NaN bug in KL scoring, and used repeated sampling to separate benchmark noise from real quality drops.</li>
+          <li>Moved our evaluation fork from hand-porting benchmarks to tracking upstream: merged <strong>800+ upstream commits</strong> (+510K, −40K lines), resolved <strong>53 merge conflicts</strong> and validated the merged fork with ~<strong>3,000 GPU-hours</strong> of regression runs.</li>
+        </ul>
+        <p><strong>Nutanix Technologies</strong>, Member of Technical Staff – Intern (AI) | Bengaluru <em>May 2025 – Jul 2025</em></p>
+        <ul>
+          <li>Benchmarked, profiled and tuned <strong>LLM inference schedulers</strong> (<strong>AIBrix</strong>, <strong>llm-d</strong>, <strong>NVIDIA Dynamo</strong>) on <strong>vLLM</strong> with <strong>Kubernetes</strong> and <strong>Docker</strong>, measuring throughput, latency, resource utilisation and load imbalance across pods in a cluster.</li>
+          <li>Designed a <strong>profile-based smart routing framework</strong> for multi-model <strong>inference clusters</strong>, with adaptive scorer activation, triggers driven by live metrics and automatic fallbacks, to improve throughput and <strong>SLO adherence</strong>; wrote an internal paper.</li>
+          <li>Won the <strong>Nutanix Intern Hackathon 2025</strong> with an <strong>agentic AI assistant</strong> (<strong>RAG</strong>, <strong>MCP</strong> tools) for client support and on-call work.</li>
+        </ul>
+        <p><strong>FactSet Systems</strong>, Software Engineer – I <em>Jun 2023 – Jul 2023</em></p>
+        <ul>
+          <li>Maintained low-latency <strong>C++</strong> services in the real-time <strong>news alert pipeline</strong>; refactored legacy modules to use <strong>smart pointers</strong>.</li>
+        </ul>
+        <p><strong>FactSet Systems</strong>, Software Engineer – Intern <em>Jan 2023 – May 2023</em></p>
+        <ul>
+          <li>Migrated a legacy desktop research-evaluation tool to a <strong>Vue.js</strong> web app with asynchronous data loading and modular components.</li>
+        </ul>
+        <p><strong>IIIT Hyderabad</strong>, Data Analyst – Intern (IndicWiki project) <em>Mar 2022 – May 2022</em></p>
+        <ul>
+          <li>Built and ran Python <strong>data and NLP pipelines</strong> that generated <strong>12,500</strong> Telugu Wikipedia articles on birds and <strong>4,500</strong> on Padma awardees (targets 10,000 and 2,500) from Wikidata, with schema checks, de-duplication and entity normalisation.</li>
+        </ul>
+        <h3>Education</h3>
+        <p><strong>Indian Institute of Science (IISc)</strong>, M.Tech in Artificial Intelligence | Bengaluru — CGPA 8.6/10 (Distinction) <em>2024 – 2026</em></p>
+        <p><strong>JNTUA College of Engineering</strong>, B.Tech in Computer Science | Ananthapuramu — CGPA 8.5/10 <em>2019 – 2023</em></p>
+        <p><strong>Courses:</strong> ML | DLCV (A+) | NLP | GenAI &amp; Agentic AI | Linear Algebra | Stochastic Models | Optimization | Game Theory</p>
+        <h3>Projects</h3>
+        <p><strong>LLM Pre-Training from Scratch (myT-LLM)</strong> <a href="https://github.com/Mahanth-Maha/myt-LLM" target="_blank" rel="noreferrer">[Code</a> | <a href="https://mahanthyalla.in/myt-LLM/paper/myT_LLM_Technical_Report.pdf" target="_blank" rel="noreferrer">Report</a> | <a href="https://huggingface.co/collections/myalla/myt-llm-6b1cd9826175265f252ca3e7" target="_blank" rel="noreferrer">Model</a>] — Personal Project <em>Jan 2025 – Dec 2026</em></p>
+        <ul>
+          <li>Built a decoder-only Transformer <strong>pre-training framework</strong> from scratch in <strong>PyTorch</strong> and pre-trained <strong>35+ models from 15M to 1B parameters</strong> (<strong>FlashAttention</strong>, <strong>GQA</strong>, <strong>RoPE</strong>, <strong>RMSNorm</strong>, <strong>SwiGLU</strong>, KV cache), chosen with <strong>55 ablations</strong>.</li>
+          <li>Trained on <strong>AMD MI300X</strong> GPUs in <strong>bf16</strong> for ~<strong>450 GPU-hours</strong> (10.3B tokens per 390M run at ~83K tokens/s with torch.compile and gradient accumulation) and released <strong>8 models</strong> on <strong>Hugging Face</strong> with a 6-page technical report and model cards.</li>
+          <li><strong>Benchmarked</strong> all checkpoints zero-shot with lm-evaluation-harness against 12 open models: the 392M model reached a <strong>43.3%</strong> 5-task average, ahead of <strong>Cerebras-GPT-590M</strong> (42.0%) and token-matched <strong>Pythia-410M</strong> (40.4%) on the same harness.</li>
+          <li>Traced broken-looking samples and a high validation loss to <strong>KV-cache decoding bugs</strong> (wrong causal mask for single-token queries, missing prompt prefill) and a 2.6K-token off-domain validation split; fixed all three and <strong>unit-tested</strong> the fixes.</li>
+        </ul>
+        <p><strong>LASER: Zero-Shot Unlearning in ViTs</strong> <a href="https://mahanthyalla.in/Unlearn/laser.pdf" target="_blank" rel="noreferrer">[Paper</a>] (under Prof. R. Venkatesh Babu) — M.Tech Thesis <em>Feb 2025 – May 2026</em></p>
+        <ul>
+          <li>Proposed <strong>LASER</strong> (Layer-Aware Selective Erasure via Residual editing), a <strong>zero-shot</strong>, <strong>data-free</strong> method that erases a whole class from a trained ViT with <strong>low-rank (LoRA) residual edits</strong>, without access to any training, forget or retain data.</li>
+          <li>Made it <strong>layer-aware</strong>: scored candidate layers by forget accuracy, retain accuracy and <strong>membership-inference (MIA)</strong> AUC, then searched for the best set of up to 3 layers; a single-layer edit erases a class in 32 min (560× faster than retraining).</li>
+          <li>Drove <strong>forget accuracy to 0%</strong> on ImageNet-1k with ViT-B/16 at only a <strong>0.19 pp</strong> retain-accuracy drop, in a median 2.2 h per deletion on one GPU, <strong>136× faster</strong> than retraining (105–171× across classes), with a mean MIA AUC of 0.30.</li>
+          <li>Worked unchanged on 6 ViT/DeiT models (6M–307M params); matched data-dependent methods (SCRUB, SalUn) on retain accuracy while running <strong>60–140×</strong> faster. <em>(NeurIPS 2026 submission, withdrawn)</em></li>
+        </ul>
+        <p><strong>ReflectLM-1.5B: Tool-Calling Small LLM</strong> <a href="https://github.com/Mahanth-Maha/ReflectLM" target="_blank" rel="noreferrer">[Code</a> | <a href="https://huggingface.co/myalla/ReflectLM-1.5B" target="_blank" rel="noreferrer">Model</a>] — Personal Project <em>Jul 2026 – Dec 2026</em></p>
+        <ul>
+          <li>Fine-tuned <strong>Qwen2.5-1.5B-Instruct</strong> into a <strong>tool-calling</strong> base for <strong>agentic AI</strong>, using a <strong>214K-example SFT</strong> mix: synthetic dialogues from a Qwen2.5-14B teacher on <strong>4 GPUs with vLLM</strong>, APIGen calls with reasoning traces and no-tool negatives.</li>
+          <li><strong>Benchmarked</strong> it against the stock model: <strong>BFCL</strong> non-live AST rose from 83.9 to <strong>87.4</strong> (<strong>22% fewer errors</strong>, 26% fewer on parallel calls) and NexusRaven exact call match from 50.3 to 53.1; released the model and its benchmark results on <strong>Hugging Face</strong>.</li>
+          <li>Building a <strong>ReAct-style agent</strong> on the fine-tuned model with an OpenAI-compatible API and real tools (weather, geocoding, Wikipedia, arXiv), one tool call per turn with private reasoning; multi-agent and RAG versions are planned next.</li>
+        </ul>
+        <p><strong>LoRA Fine-Tuning of Qwen2.5-7B for Python Code Generation</strong> <a href="https://github.com/Mahanth-Maha/GenAI" target="_blank" rel="noreferrer">[Code</a> | <a href="https://mahanthyalla.in/GenAI/notebooks/results/LoRA_Python_code_FT_Report.pdf" target="_blank" rel="noreferrer">Report</a>] — Personal Project <em>Sep 2025 – Oct 2025</em></p>
+        <ul>
+          <li>Fine-tuned <strong>Qwen2.5-7B</strong> for Python code generation with <strong>PEFT LoRA</strong>, using <strong>QLoRA (NF4)</strong> for memory-bound runs, and swept 50+ rank and alpha configurations scored on code similarity and <strong>execution success</strong> of the generated programs.</li>
+          <li>Best configuration was r=8, α=16, with <strong>90% execution success</strong> and 30.9 BLEU on held-out Python tasks.</li>
+        </ul>
+        <p><strong>Image Captioning with Vision Transformers from Scratch</strong> <a href="https://github.com/Mahanth-Maha/image-captioning-ViT-GPT" target="_blank" rel="noreferrer">[Code</a>] — Personal Project <em>Aug 2025 – Oct 2025</em></p>
+        <ul>
+          <li>Built ViT, DeiT, Swin and PVT encoders with a GPT-style decoder from scratch (SwiGLU, FlashAttention, RMSNorm, RoPE), and trained them on MS-COCO captions with <strong>multi-GPU PyTorch DDP</strong>, gradient accumulation and gradient checkpointing.</li>
+        </ul>
+        <p><strong>Zero-Shot Class Unlearning in CNNs</strong> <a href="https://github.com/Mahanth-Maha/ZeroShotUnlearning" target="_blank" rel="noreferrer">[Code</a> | <a href="https://mahanthyalla.in/ZeroShotUnlearning/WhitePaper_ZeroShotUnlearning.pdf" target="_blank" rel="noreferrer">Report</a>] — Course Project <em>Feb 2025 – May 2025</em></p>
+        <ul>
+          <li>Removed chosen classes from trained CNNs (LeNet-5 up to ResNet-50, MNIST up to ImageNet) without the original data, using <strong>class impressions</strong> and a tail-layer differential loss: 0% forget accuracy with little impact on the other classes.</li>
+        </ul>
+        <h3>Technical Skills</h3>
+        <ul>
+          <li><strong>Languages &amp; tools:</strong> Python, C++, C, SQL, Bash, Linux, Git, Docker, Kubernetes (K8s), WandB, LaTeX</li>
+          <li><strong>Libraries:</strong> NumPy, pandas, scikit-learn, NLTK, OpenCV, PyTorch, Hugging Face (transformers, datasets), PEFT, TRL</li>
+          <li><strong>Machine learning:</strong> Linear and logistic regression, SVM, decision trees, bagging and boosting, k-NN, naive Bayes, k-means</li>
+          <li><strong>Deep learning:</strong> CNNs, Transformers, ViT, attention variants, backpropagation and autograd, scaling laws</li>
+          <li><strong>Training:</strong> SFT, GRPO, distributed data parallel (DDP), mixed precision, optimizers (SGD, Adam, AdamW), model compression</li>
+          <li><strong>Inference:</strong> LLM inference optimization, vLLM, SGLang, batching, KV caching, throughput and latency profiling</li>
+          <li><strong>Agentic AI:</strong> Tool use, ReAct agents, MCP, RAG, LangChain, embeddings, FAISS, synthetic data generation</li>
+          <li><strong>Platforms:</strong> NVIDIA (CUDA) and AMD (ROCm) GPUs, Cerebras inference endpoints, Databricks (Delta Lake)</li>
+        </ul>
+        <h3>Implemented From Scratch</h3>
+        <ul>
+          <li><strong>Deep learning:</strong> Autograd <a href="https://github.com/Mahanth-Maha/DeepLearn/tree/main/auto_gradient" target="_blank" rel="noreferrer">[Code</a>]; attention (causal, cross, MHA, GQA), RoPE, RMSNorm, SwiGLU, LoRA</li>
+          <li><strong>Models:</strong> MLP and CNN in NumPy <a href="https://github.com/Mahanth-Maha/DeepLearn/tree/main/Models_for_images" target="_blank" rel="noreferrer">[Code</a>]; Transformer LMs, ViT, Swin, DeiT</li>
+          <li><strong>Optimisers &amp; ML:</strong> SGD, RMSprop, Adam, AdamW; linear and logistic regression, SVM, K-means <a href="https://github.com/Mahanth-Maha/BasicML/tree/main/MahaML" target="_blank" rel="noreferrer">[Code</a>]</li>
+        </ul>
+        <h3>Achievements</h3>
+        <ul>
+          <li><strong>All India Rank 24</strong> in GATE CSE 2024 (99.98 percentile) and <strong>AIR 186</strong> in GATE CSE 2023; <strong>AIR 724</strong> in GATE DA 2024.</li>
+          <li><strong>AMD AI Premier League 2025</strong> <a href="https://github.com/Mahanth-Maha/AMD-AI-Hackathon" target="_blank" rel="noreferrer">[Code</a>] (team of 3): fine-tuned Qwen3-4B question and answer agents with <strong>LoRA SFT</strong> and <strong>GRPO</strong> on ~1.4K synthetic logic puzzles, with rewards for answer format and correctness, for a head-to-head arena.</li>
+          <li><strong>Databricks Hackathon 2026</strong> <a href="https://github.com/Mahanth-Maha/DataBricks_Hackathon_2K26" target="_blank" rel="noreferrer">[Code</a>]: built Nyaya Deepam, a multilingual legal assistant for Indian criminal law.</li>
+          <li>M.Tech (AI) with <strong>Distinction</strong> (CGPA 8.6/10) from IISc Bengaluru and an <strong>A+</strong> in Deep Learning for Computer Vision (DLCV).</li>
+        </ul>
     </main>
-    <script src="libs/marked.min.js"></script>
-    <script src="libs/html2pdf.bundle.min.js"></script>
 
     <script src="script.js"></script>
 </body>
