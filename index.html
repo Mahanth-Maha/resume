@@ -14,104 +14,600 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="actions">
-        <a class="action-btn" href="https://mahanthyalla.in/" title="Back to Home">← Home</a>
-        <button id="theme-toggle" title="Toggle Dark/Light Mode">🌙</button>
-        <a id="print-btn" class="action-btn" href="Mahanth_Yalla_MLE_MTechAI_IISc_CV_Public.pdf" download="Mahanth_Yalla_MLE_CV.pdf" title="Download Synced PDF CV">🖨️ PDF</a>
-    </div>
+    <!-- Local Inline SVG Icon Sprite (0 external requests) -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+        <symbol id="ic-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></symbol>
+        <symbol id="ic-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></symbol>
+        <symbol id="ic-compress" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></symbol>
+        <symbol id="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+        <symbol id="ic-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+        <symbol id="ic-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+        <symbol id="ic-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></symbol>
+        <symbol id="ic-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.51 2.87 8.33 6.85 9.68.5.09.69-.22.69-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.36 1.12 2.94.86.09-.68.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .85-.28 2.79 1.05a9.2 9.2 0 0 1 5.08 0c1.94-1.33 2.79-1.05 2.79-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.95-2.34 4.82-4.57 5.07.36.32.68.95.68 1.92 0 1.38-.01 2.49-.01 2.83 0 .27.18.59.69.49A10.06 10.06 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></symbol>
+        <symbol id="ic-hf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="#ffd21e" stroke="#d97706"/><circle cx="9" cy="10" r="1.1" fill="#1f2937" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="#1f2937" stroke="none"/><path d="M8.5 14.2c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2" stroke="#1f2937"/></symbol>
+        <symbol id="ic-projects" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></symbol>
+        <symbol id="ic-blog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></symbol>
+        <symbol id="ic-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol>
+        <symbol id="ic-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+        <symbol id="ic-grad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+        <symbol id="ic-univ" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></symbol>
+        <symbol id="ic-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+        <symbol id="ic-branch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></symbol>
+        <symbol id="ic-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></symbol>
+        <symbol id="ic-eraser" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20H7L3 16a2 2 0 0 1 0-2.83l9.9-9.9a2 2 0 0 1 2.83 0l5.44 5.44a2 2 0 0 1 0 2.83L13 20"/></symbol>
+        <symbol id="ic-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+        <symbol id="ic-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/><path d="M12 8v8"/></symbol>
+        <symbol id="ic-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></symbol>
+        <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+        <symbol id="ic-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+        <symbol id="ic-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></symbol>
+        <symbol id="ic-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"/></symbol>
+        <symbol id="ic-cube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
+        <symbol id="ic-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></symbol>
+    </svg>
 
-    <main id="resume-content" class="container">
-        <h1>Mahanth Yalla</h1>
-        <p>Machine Learning Engineer · M.Tech (AI), IISc Bengaluru</p>
-        <p><a href="https://mahanthyalla.in/" target="_blank" rel="noreferrer">mahanthyalla.in</a> · <a href="https://www.linkedin.com/in/mahanth-maha" target="_blank" rel="noreferrer">LinkedIn</a> · <a href="https://github.com/Mahanth-Maha" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://huggingface.co/myalla" target="_blank" rel="noreferrer">Hugging Face</a> · <a href="https://mahanthyalla.in/resume/Mahanth_Yalla_MLE_MTechAI_IISc_CV_Public.pdf" target="_blank" rel="noreferrer">CV PDF</a></p>
-        <h3>Experience</h3>
-        <p><strong>Cerebras Systems</strong>, Member of Technical Staff – I (Applied ML) | Bengaluru <em>Aug 2026 – Present</em></p>
-        <ul>
-          <li>Brought up <strong>LLM evaluation</strong> in our <strong>EvalScope</strong> harness: reviewed ~50 eval papers, proposed 8 <strong>benchmarks for LLMs</strong>, added <strong>agentic</strong>, <strong>tool-calling</strong>, <strong>multimodal</strong> and <strong>speech</strong> benchmarks (BFCL, τ-bench, BrowseComp, Toolathlon, OmniDocBench, HLE, ScreenSpot-Pro, LibriSpeech), with <strong>LLM-as-judge</strong> scorers where needed and <strong>licence checks</strong> for every benchmark.</li>
-          <li>Built <strong>numerical-parity checks</strong> (token-level <strong>KL divergence</strong> and regression suites) comparing Cerebras endpoints with <strong>GPU references</strong> served by <strong>vLLM</strong> and <strong>SGLang</strong> before launches, so that model quality on Cerebras hardware matches GPU runs.</li>
-          <li>Made the parity checks work for <strong>vision-language models</strong> by fixing image-input replay across vLLM, SGLang and Cerebras endpoints, fixed a NaN bug in KL scoring, and used repeated sampling to separate benchmark noise from real quality drops.</li>
-          <li>Moved our evaluation fork from hand-porting benchmarks to tracking upstream: merged <strong>800+ upstream commits</strong> (+510K, −40K lines), resolved <strong>53 merge conflicts</strong> and validated the merged fork with ~<strong>3,000 GPU-hours</strong> of regression runs.</li>
-        </ul>
-        <p><strong>Nutanix Technologies</strong>, Member of Technical Staff – Intern (AI) | Bengaluru <em>May 2025 – Jul 2025</em></p>
-        <ul>
-          <li>Benchmarked, profiled and tuned <strong>LLM inference schedulers</strong> (<strong>AIBrix</strong>, <strong>llm-d</strong>, <strong>NVIDIA Dynamo</strong>) on <strong>vLLM</strong> with <strong>Kubernetes</strong> and <strong>Docker</strong>, measuring throughput, latency, resource utilisation and load imbalance across pods in a cluster.</li>
-          <li>Designed a <strong>profile-based smart routing framework</strong> for multi-model <strong>inference clusters</strong>, with adaptive scorer activation, triggers driven by live metrics and automatic fallbacks, to improve throughput and <strong>SLO adherence</strong>; wrote an internal paper.</li>
-          <li>Won the <strong>Nutanix Intern Hackathon 2025</strong> with an <strong>agentic AI assistant</strong> (<strong>RAG</strong>, <strong>MCP</strong> tools) for client support and on-call work.</li>
-        </ul>
-        <p><strong>FactSet Systems</strong>, Software Engineer – I <em>Jun 2023 – Jul 2023</em></p>
-        <ul>
-          <li>Maintained low-latency <strong>C++</strong> services in the real-time <strong>news alert pipeline</strong>; refactored legacy modules to use <strong>smart pointers</strong>.</li>
-        </ul>
-        <p><strong>FactSet Systems</strong>, Software Engineer – Intern <em>Jan 2023 – May 2023</em></p>
-        <ul>
-          <li>Migrated a legacy desktop research-evaluation tool to a <strong>Vue.js</strong> web app with asynchronous data loading and modular components.</li>
-        </ul>
-        <p><strong>IIIT Hyderabad</strong>, Data Analyst – Intern (IndicWiki project) <em>Mar 2022 – May 2022</em></p>
-        <ul>
-          <li>Built and ran Python <strong>data and NLP pipelines</strong> that generated <strong>12,500</strong> Telugu Wikipedia articles on birds and <strong>4,500</strong> on Padma awardees (targets 10,000 and 2,500) from Wikidata, with schema checks, de-duplication and entity normalisation.</li>
-        </ul>
-        <h3>Education</h3>
-        <p><strong>Indian Institute of Science (IISc)</strong>, M.Tech in Artificial Intelligence | Bengaluru — CGPA 8.6/10 (Distinction) <em>2024 – 2026</em></p>
-        <p><strong>JNTUA College of Engineering</strong>, B.Tech in Computer Science | Ananthapuramu — CGPA 8.5/10 <em>2019 – 2023</em></p>
-        <p><strong>Courses:</strong> ML | DLCV (A+) | NLP | GenAI &amp; Agentic AI | Linear Algebra | Stochastic Models | Optimization | Game Theory</p>
-        <h3>Projects</h3>
-        <p><strong>LLM Pre-Training from Scratch (myT-LLM)</strong> <a href="https://github.com/Mahanth-Maha/myt-LLM" target="_blank" rel="noreferrer">[Code</a> | <a href="https://mahanthyalla.in/myt-LLM/paper/myT_LLM_Technical_Report.pdf" target="_blank" rel="noreferrer">Report</a> | <a href="https://huggingface.co/collections/myalla/myt-llm-6b1cd9826175265f252ca3e7" target="_blank" rel="noreferrer">Model</a>] — Personal Project <em>Jan 2025 – Dec 2026</em></p>
-        <ul>
-          <li>Built a decoder-only Transformer <strong>pre-training framework</strong> from scratch in <strong>PyTorch</strong> and pre-trained <strong>35+ models from 15M to 1B parameters</strong> (<strong>FlashAttention</strong>, <strong>GQA</strong>, <strong>RoPE</strong>, <strong>RMSNorm</strong>, <strong>SwiGLU</strong>, KV cache), chosen with <strong>55 ablations</strong>.</li>
-          <li>Trained on <strong>AMD MI300X</strong> GPUs in <strong>bf16</strong> for ~<strong>450 GPU-hours</strong> (10.3B tokens per 390M run at ~83K tokens/s with torch.compile and gradient accumulation) and released <strong>8 models</strong> on <strong>Hugging Face</strong> with a 6-page technical report and model cards.</li>
-          <li><strong>Benchmarked</strong> all checkpoints zero-shot with lm-evaluation-harness against 12 open models: the 392M model reached a <strong>43.3%</strong> 5-task average, ahead of <strong>Cerebras-GPT-590M</strong> (42.0%) and token-matched <strong>Pythia-410M</strong> (40.4%) on the same harness.</li>
-          <li>Traced broken-looking samples and a high validation loss to <strong>KV-cache decoding bugs</strong> (wrong causal mask for single-token queries, missing prompt prefill) and a 2.6K-token off-domain validation split; fixed all three and <strong>unit-tested</strong> the fixes.</li>
-        </ul>
-        <p><strong>LASER: Zero-Shot Unlearning in ViTs</strong> <a href="https://mahanthyalla.in/Unlearn/laser.pdf" target="_blank" rel="noreferrer">[Paper</a>] (under Prof. R. Venkatesh Babu) — M.Tech Thesis <em>Feb 2025 – May 2026</em></p>
-        <ul>
-          <li>Proposed <strong>LASER</strong> (Layer-Aware Selective Erasure via Residual editing), a <strong>zero-shot</strong>, <strong>data-free</strong> method that erases a whole class from a trained ViT with <strong>low-rank (LoRA) residual edits</strong>, without access to any training, forget or retain data.</li>
-          <li>Made it <strong>layer-aware</strong>: scored candidate layers by forget accuracy, retain accuracy and <strong>membership-inference (MIA)</strong> AUC, then searched for the best set of up to 3 layers; a single-layer edit erases a class in 32 min (560× faster than retraining).</li>
-          <li>Drove <strong>forget accuracy to 0%</strong> on ImageNet-1k with ViT-B/16 at only a <strong>0.19 pp</strong> retain-accuracy drop, in a median 2.2 h per deletion on one GPU, <strong>136× faster</strong> than retraining (105–171× across classes), with a mean MIA AUC of 0.30.</li>
-          <li>Worked unchanged on 6 ViT/DeiT models (6M–307M params); matched data-dependent methods (SCRUB, SalUn) on retain accuracy while running <strong>60–140×</strong> faster. <em>(NeurIPS 2026 submission, withdrawn)</em></li>
-        </ul>
-        <p><strong>ReflectLM-1.5B: Tool-Calling Small LLM</strong> <a href="https://github.com/Mahanth-Maha/ReflectLM" target="_blank" rel="noreferrer">[Code</a> | <a href="https://huggingface.co/myalla/ReflectLM-1.5B" target="_blank" rel="noreferrer">Model</a>] — Personal Project <em>Jul 2026 – Dec 2026</em></p>
-        <ul>
-          <li>Fine-tuned <strong>Qwen2.5-1.5B-Instruct</strong> into a <strong>tool-calling</strong> base for <strong>agentic AI</strong>, using a <strong>214K-example SFT</strong> mix: synthetic dialogues from a Qwen2.5-14B teacher on <strong>4 GPUs with vLLM</strong>, APIGen calls with reasoning traces and no-tool negatives.</li>
-          <li><strong>Benchmarked</strong> it against the stock model: <strong>BFCL</strong> non-live AST rose from 83.9 to <strong>87.4</strong> (<strong>22% fewer errors</strong>, 26% fewer on parallel calls) and NexusRaven exact call match from 50.3 to 53.1; released the model and its benchmark results on <strong>Hugging Face</strong>.</li>
-          <li>Building a <strong>ReAct-style agent</strong> on the fine-tuned model with an OpenAI-compatible API and real tools (weather, geocoding, Wikipedia, arXiv), one tool call per turn with private reasoning; multi-agent and RAG versions are planned next.</li>
-        </ul>
-        <p><strong>LoRA Fine-Tuning of Qwen2.5-7B for Python Code Generation</strong> <a href="https://github.com/Mahanth-Maha/GenAI" target="_blank" rel="noreferrer">[Code</a> | <a href="https://mahanthyalla.in/GenAI/notebooks/results/LoRA_Python_code_FT_Report.pdf" target="_blank" rel="noreferrer">Report</a>] — Personal Project <em>Sep 2025 – Oct 2025</em></p>
-        <ul>
-          <li>Fine-tuned <strong>Qwen2.5-7B</strong> for Python code generation with <strong>PEFT LoRA</strong>, using <strong>QLoRA (NF4)</strong> for memory-bound runs, and swept 50+ rank and alpha configurations scored on code similarity and <strong>execution success</strong> of the generated programs.</li>
-          <li>Best configuration was r=8, α=16, with <strong>90% execution success</strong> and 30.9 BLEU on held-out Python tasks.</li>
-        </ul>
-        <p><strong>Image Captioning with Vision Transformers from Scratch</strong> <a href="https://github.com/Mahanth-Maha/image-captioning-ViT-GPT" target="_blank" rel="noreferrer">[Code</a>] — Personal Project <em>Aug 2025 – Oct 2025</em></p>
-        <ul>
-          <li>Built ViT, DeiT, Swin and PVT encoders with a GPT-style decoder from scratch (SwiGLU, FlashAttention, RMSNorm, RoPE), and trained them on MS-COCO captions with <strong>multi-GPU PyTorch DDP</strong>, gradient accumulation and gradient checkpointing.</li>
-        </ul>
-        <p><strong>Zero-Shot Class Unlearning in CNNs</strong> <a href="https://github.com/Mahanth-Maha/ZeroShotUnlearning" target="_blank" rel="noreferrer">[Code</a> | <a href="https://mahanthyalla.in/ZeroShotUnlearning/WhitePaper_ZeroShotUnlearning.pdf" target="_blank" rel="noreferrer">Report</a>] — Course Project <em>Feb 2025 – May 2025</em></p>
-        <ul>
-          <li>Removed chosen classes from trained CNNs (LeNet-5 up to ResNet-50, MNIST up to ImageNet) without the original data, using <strong>class impressions</strong> and a tail-layer differential loss: 0% forget accuracy with little impact on the other classes.</li>
-        </ul>
-        <h3>Technical Skills</h3>
-        <ul>
-          <li><strong>Languages &amp; tools:</strong> Python, C++, C, SQL, Bash, Linux, Git, Docker, Kubernetes (K8s), WandB, LaTeX</li>
-          <li><strong>Libraries:</strong> NumPy, pandas, scikit-learn, NLTK, OpenCV, PyTorch, Hugging Face (transformers, datasets), PEFT, TRL</li>
-          <li><strong>Machine learning:</strong> Linear and logistic regression, SVM, decision trees, bagging and boosting, k-NN, naive Bayes, k-means</li>
-          <li><strong>Deep learning:</strong> CNNs, Transformers, ViT, attention variants, backpropagation and autograd, scaling laws</li>
-          <li><strong>Training:</strong> SFT, GRPO, distributed data parallel (DDP), mixed precision, optimizers (SGD, Adam, AdamW), model compression</li>
-          <li><strong>Inference:</strong> LLM inference optimization, vLLM, SGLang, batching, KV caching, throughput and latency profiling</li>
-          <li><strong>Agentic AI:</strong> Tool use, ReAct agents, MCP, RAG, LangChain, embeddings, FAISS, synthetic data generation</li>
-          <li><strong>Platforms:</strong> NVIDIA (CUDA) and AMD (ROCm) GPUs, Cerebras inference endpoints, Databricks (Delta Lake)</li>
-        </ul>
-        <h3>Implemented From Scratch</h3>
-        <ul>
-          <li><strong>Deep learning:</strong> Autograd <a href="https://github.com/Mahanth-Maha/DeepLearn/tree/main/auto_gradient" target="_blank" rel="noreferrer">[Code</a>]; attention (causal, cross, MHA, GQA), RoPE, RMSNorm, SwiGLU, LoRA</li>
-          <li><strong>Models:</strong> MLP and CNN in NumPy <a href="https://github.com/Mahanth-Maha/DeepLearn/tree/main/Models_for_images" target="_blank" rel="noreferrer">[Code</a>]; Transformer LMs, ViT, Swin, DeiT</li>
-          <li><strong>Optimisers &amp; ML:</strong> SGD, RMSprop, Adam, AdamW; linear and logistic regression, SVM, K-means <a href="https://github.com/Mahanth-Maha/BasicML/tree/main/MahaML" target="_blank" rel="noreferrer">[Code</a>]</li>
-        </ul>
-        <h3>Achievements</h3>
-        <ul>
-          <li><strong>All India Rank 24</strong> in GATE CSE 2024 (99.98 percentile) and <strong>AIR 186</strong> in GATE CSE 2023; <strong>AIR 724</strong> in GATE DA 2024.</li>
-          <li><strong>AMD AI Premier League 2025</strong> <a href="https://github.com/Mahanth-Maha/AMD-AI-Hackathon" target="_blank" rel="noreferrer">[Code</a>] (team of 3): fine-tuned Qwen3-4B question and answer agents with <strong>LoRA SFT</strong> and <strong>GRPO</strong> on ~1.4K synthetic logic puzzles, with rewards for answer format and correctness, for a head-to-head arena.</li>
-          <li><strong>Databricks Hackathon 2026</strong> <a href="https://github.com/Mahanth-Maha/DataBricks_Hackathon_2K26" target="_blank" rel="noreferrer">[Code</a>]: built Nyaya Deepam, a multilingual legal assistant for Indian criminal law.</li>
-          <li>M.Tech (AI) with <strong>Distinction</strong> (CGPA 8.6/10) from IISc Bengaluru and an <strong>A+</strong> in Deep Learning for Computer Vision (DLCV).</li>
-        </ul>
+    <!-- Sticky Action Bar -->
+    <nav class="topbar" aria-label="Resume actions">
+        <div class="topbar-inner">
+            <div class="topbar-left">
+                <a class="btn" href="https://mahanthyalla.in/" title="Back to Portfolio">
+                    <svg><use href="#ic-arrow-left"/></svg> Home
+                </a>
+                <a class="btn" href="https://projects.mahanthyalla.in/" title="All Projects">
+                    <svg><use href="#ic-folder"/></svg> Projects
+                </a>
+            </div>
+            <div class="topbar-right">
+                <button id="toggle-all-btn" class="btn" type="button" title="Expand or collapse all cards">
+                    <svg><use href="#ic-compress"/></svg> Collapse All
+                </button>
+                <button id="theme-toggle" class="btn" type="button" title="Toggle Dark/Light Mode">
+                    <svg><use href="#ic-moon"/></svg> Dark
+                </button>
+                <a id="print-btn" class="btn btn-primary" href="Mahanth_Yalla_MLE_MTechAI_IISc_CV_Public.pdf" download="Mahanth_Yalla_MLE_CV.pdf" title="Download Synced PDF CV">
+                    <svg><use href="#ic-download"/></svg> Download PDF
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page">
+
+        <!-- Header Card -->
+        <header class="hero-card">
+            <div class="hero-top">
+                <div class="hero-title">
+                    <h1>Mahanth Yalla</h1>
+                    <p class="hero-subtitle">Machine Learning Engineer · LLM Inference, Evaluation &amp; Pre-Training · M.Tech (AI), IISc Bengaluru</p>
+                </div>
+            </div>
+            <div class="hero-links">
+                <a class="link-pill" href="https://mahanthyalla.in/" target="_blank" rel="noreferrer">
+                    <svg><use href="#ic-globe"/></svg> mahanthyalla.in
+                </a>
+                <a class="link-pill" href="https://www.linkedin.com/in/mahanth-maha" target="_blank" rel="noreferrer">
+                    <svg><use href="#ic-linkedin"/></svg> LinkedIn
+                </a>
+                <a class="link-pill" href="https://github.com/Mahanth-Maha" target="_blank" rel="noreferrer">
+                    <svg><use href="#ic-github"/></svg> GitHub
+                </a>
+                <a class="link-pill" href="https://huggingface.co/myalla" target="_blank" rel="noreferrer">
+                    <svg><use href="#ic-hf"/></svg> Hugging Face
+                </a>
+                <a class="link-pill" href="https://projects.mahanthyalla.in/" target="_blank" rel="noreferrer">
+                    <svg><use href="#ic-projects"/></svg> Projects
+                </a>
+                <a class="link-pill" href="https://blogs.mahanthyalla.in/" target="_blank" rel="noreferrer">
+                    <svg><use href="#ic-blog"/></svg> Blogs
+                </a>
+                <a class="link-pill" href="Mahanth_Yalla_MLE_MTechAI_IISc_CV_Public.pdf" download="Mahanth_Yalla_MLE_CV.pdf">
+                    <svg><use href="#ic-file"/></svg> CV PDF
+                </a>
+            </div>
+        </header>
+
+        <!-- Experience Section -->
+        <section class="cv-section" id="experience">
+            <h2 class="section-heading"><svg><use href="#ic-briefcase"/></svg> Experience</h2>
+
+            <!-- Cerebras -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo">
+                            <img src="assets/logos/cerebras.jpg" alt="Cerebras Systems logo" width="44" height="44" decoding="async">
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <span class="card-title">Cerebras Systems</span>
+                                <span class="type-badge">Bengaluru</span>
+                            </div>
+                            <div class="card-subtitle">Member of Technical Staff – I (Applied ML)</div>
+                        </div>
+                        <div class="card-right">
+                            <span class="date-pill">Aug 2026 – Present</span>
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <ul>
+                        <li>Brought up <strong>LLM evaluation</strong> in our <strong>EvalScope</strong> harness: reviewed ~50 eval papers, proposed 8 <strong>benchmarks for LLMs</strong>, added <strong>agentic</strong>, <strong>tool-calling</strong>, <strong>multimodal</strong> and <strong>speech</strong> benchmarks (BFCL, τ-bench, BrowseComp, Toolathlon, OmniDocBench, HLE, ScreenSpot-Pro, LibriSpeech), with <strong>LLM-as-judge</strong> scorers where needed and <strong>licence checks</strong> for every benchmark.</li>
+                        <li>Built <strong>numerical-parity checks</strong> (token-level <strong>KL divergence</strong> and regression suites) comparing Cerebras endpoints with <strong>GPU references</strong> served by <strong>vLLM</strong> and <strong>SGLang</strong> before launches, so that model quality on Cerebras hardware matches GPU runs.</li>
+                        <li>Made the parity checks work for <strong>vision-language models</strong> by fixing image-input replay across vLLM, SGLang and Cerebras endpoints, fixed a NaN bug in KL scoring, and used repeated sampling to separate benchmark noise from real quality drops.</li>
+                        <li>Moved our evaluation fork from hand-porting benchmarks to tracking upstream: merged <strong>800+ upstream commits</strong> (+510K, −40K lines), resolved <strong>53 merge conflicts</strong> and validated the merged fork with ~<strong>3,000 GPU-hours</strong> of regression runs.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <!-- Nutanix -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo">
+                            <img src="assets/logos/nutanix.png" alt="Nutanix logo" width="44" height="44" decoding="async">
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <span class="card-title">Nutanix Technologies</span>
+                                <span class="type-badge">Bengaluru</span>
+                            </div>
+                            <div class="card-subtitle">Member of Technical Staff – Intern (AI)</div>
+                        </div>
+                        <div class="card-right">
+                            <span class="date-pill">May 2025 – Jul 2025</span>
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <ul>
+                        <li>Benchmarked, profiled and tuned <strong>LLM inference schedulers</strong> (<strong>AIBrix</strong>, <strong>llm-d</strong>, <strong>NVIDIA Dynamo</strong>) on <strong>vLLM</strong> with <strong>Kubernetes</strong> and <strong>Docker</strong>, measuring throughput, latency, resource utilisation and load imbalance across pods in a cluster.</li>
+                        <li>Designed a <strong>profile-based smart routing framework</strong> for multi-model <strong>inference clusters</strong>, with adaptive scorer activation, triggers driven by live metrics and automatic fallbacks, to improve throughput and <strong>SLO adherence</strong>; wrote an internal paper.</li>
+                        <li>Won the <strong>Nutanix Intern Hackathon 2025</strong> with an <strong>agentic AI assistant</strong> (<strong>RAG</strong>, <strong>MCP</strong> tools) for client support and on-call work.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <!-- FactSet -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo">
+                            <img src="assets/logos/factset.png" alt="FactSet logo" width="44" height="44" decoding="async">
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <span class="card-title">FactSet Systems</span>
+                            </div>
+                            <div class="card-subtitle">Software Engineer – I &amp; Software Engineer – Intern</div>
+                        </div>
+                        <div class="card-right">
+                            <span class="date-pill">Jan 2023 – Jul 2023</span>
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <div class="subrole-block">
+                        <div class="subrole-header">
+                            <span class="subrole-title">Software Engineer – I</span>
+                            <span class="subrole-date">Jun 2023 – Jul 2023</span>
+                        </div>
+                        <ul>
+                            <li>Maintained low-latency <strong>C++</strong> services in the real-time <strong>news alert pipeline</strong>; refactored legacy modules to use <strong>smart pointers</strong>.</li>
+                        </ul>
+                    </div>
+                    <div class="subrole-block">
+                        <div class="subrole-header">
+                            <span class="subrole-title">Software Engineer – Intern</span>
+                            <span class="subrole-date">Jan 2023 – May 2023</span>
+                        </div>
+                        <ul>
+                            <li>Migrated a legacy desktop research-evaluation tool to a <strong>Vue.js</strong> web app with asynchronous data loading and modular components.</li>
+                        </ul>
+                    </div>
+                </div>
+            </details>
+
+            <!-- IIIT Hyderabad -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo">
+                            <img src="assets/logos/iiith.png" alt="IIIT Hyderabad logo" width="44" height="44" decoding="async">
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <span class="card-title">IIIT Hyderabad</span>
+                                <span class="type-badge">IndicWiki</span>
+                            </div>
+                            <div class="card-subtitle">Data Analyst – Intern</div>
+                        </div>
+                        <div class="card-right">
+                            <span class="date-pill">Mar 2022 – May 2022</span>
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <ul>
+                        <li>Built and ran Python <strong>data and NLP pipelines</strong> that generated <strong>12,500</strong> Telugu Wikipedia articles on birds and <strong>4,500</strong> on Padma awardees (targets 10,000 and 2,500) from Wikidata, with schema checks, de-duplication and entity normalisation.</li>
+                    </ul>
+                </div>
+            </details>
+        </section>
+
+        <!-- Education Section -->
+        <section class="cv-section" id="education">
+            <h2 class="section-heading"><svg><use href="#ic-grad"/></svg> Education</h2>
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <div class="card-logo">
+                        <img src="assets/logos/iisc.png" alt="IISc Bengaluru logo" width="44" height="44" decoding="async">
+                    </div>
+                    <div class="card-meta">
+                        <div class="card-title">Indian Institute of Science (IISc)</div>
+                        <div class="card-subtitle">M.Tech in Artificial Intelligence · Bengaluru</div>
+                        <div class="edu-meta-row">
+                            <span class="type-badge">CGPA 8.6 / 10</span>
+                            <span class="date-pill">2024 – 2026</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="edu-card">
+                    <div class="card-logo icon-badge">
+                        <svg><use href="#ic-univ"/></svg>
+                    </div>
+                    <div class="card-meta">
+                        <div class="card-title">JNTUA College of Engineering</div>
+                        <div class="card-subtitle">B.Tech in Computer Science · Ananthapuramu</div>
+                        <div class="edu-meta-row">
+                            <span class="type-badge">CGPA 8.5 / 10</span>
+                            <span class="date-pill">2019 – 2023</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="courses-card">
+                <span class="courses-label"><svg><use href="#ic-book"/></svg> Courses:</span>
+                <div class="chip-list">
+                    <span class="chip">ML</span>
+                    <span class="chip">DLCV (A+)</span>
+                    <span class="chip">NLP</span>
+                    <span class="chip">GenAI &amp; Agentic AI</span>
+                    <span class="chip">Linear Algebra</span>
+                    <span class="chip">Stochastic Models</span>
+                    <span class="chip">Optimization</span>
+                    <span class="chip">Game Theory</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="cv-section" id="projects">
+            <h2 class="section-heading"><svg><use href="#ic-branch"/></svg> Projects</h2>
+
+            <!-- myT-LLM -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo icon-badge"><svg><use href="#ic-rocket"/></svg></div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <span class="card-title">LLM Pre-Training from Scratch (myT-LLM)</span>
+                                <span class="type-badge">Personal Project</span>
+                            </div>
+                            <div class="card-subtitle">35+ decoder-only LLMs (15M–1B params) · 8 models on Hugging Face</div>
+                        </div>
+                        <div class="card-right">
+                            <span class="date-pill">Jan 2025 – Dec 2026</span>
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <div class="card-links">
+                        <a class="mini-link" href="https://github.com/Mahanth-Maha/myt-LLM" target="_blank" rel="noreferrer"><svg><use href="#ic-github"/></svg> Code</a>
+                        <a class="mini-link" href="https://mahanthyalla.in/myt-LLM/" target="_blank" rel="noreferrer"><svg><use href="#ic-globe"/></svg> Project Page</a>
+                        <a class="mini-link" href="https://mahanthyalla.in/myt-LLM/paper/myT_LLM_Technical_Report.pdf" target="_blank" rel="noreferrer"><svg><use href="#ic-file"/></svg> Report</a>
+                        <a class="mini-link" href="https://huggingface.co/collections/myalla/myt-llm-6b1cd9826175265f252ca3e7" target="_blank" rel="noreferrer"><svg><use href="#ic-cube"/></svg> Models (HF)</a>
+                    </div>
+                    <ul>
+                        <li>Built a decoder-only Transformer <strong>pre-training framework</strong> from scratch in <strong>PyTorch</strong> and pre-trained <strong>35+ models from 15M to 1B parameters</strong> (<strong>FlashAttention</strong>, <strong>GQA</strong>, <strong>RoPE</strong>, <strong>RMSNorm</strong>, <strong>SwiGLU</strong>, KV cache), chosen with <strong>55 ablations</strong>.</li>
+                        <li>Trained on <strong>AMD MI300X</strong> GPUs in <strong>bf16</strong> for ~<strong>450 GPU-hours</strong> (10.3B tokens per 390M run at ~83K tokens/s with torch.compile and gradient accumulation) and released <strong>8 models</strong> on <strong>Hugging Face</strong> with a 6-page technical report and model cards.</li>
+                        <li><strong>Benchmarked</strong> all checkpoints zero-shot with lm-evaluation-harness against 12 open models: the 392M model reached a <strong>43.3%</strong> 5-task average, ahead of <strong>Cerebras-GPT-590M</strong> (42.0%) and token-matched <strong>Pythia-410M</strong> (40.4%) on the same harness.</li>
+                        <li>Traced broken-looking samples and a high validation loss to <strong>KV-cache decoding bugs</strong> (wrong causal mask for single-token queries, missing prompt prefill) and a 2.6K-token off-domain validation split; fixed all three and <strong>unit-tested</strong> the fixes.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <!-- LASER -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo icon-badge"><svg><use href="#ic-eraser"/></svg></div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <span class="card-title">LASER: Zero-Shot Unlearning in ViTs</span>
+                                <span class="type-badge">M.Tech Thesis</span>
+                            </div>
+                            <div class="card-subtitle">Vision &amp; AI Lab, IISc Bengaluru (under Prof. R. Venkatesh Babu)</div>
+                        </div>
+                        <div class="card-right">
+                            <span class="date-pill">Feb 2025 – May 2026</span>
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <div class="card-links">
+                        <a class="mini-link" href="https://mahanthyalla.in/Unlearn/laser.pdf" target="_blank" rel="noreferrer"><svg><use href="#ic-file"/></svg> Preprint (PDF)</a>
+                        <a class="mini-link" href="https://mahanthyalla.in/Unlearn/" target="_blank" rel="noreferrer"><svg><use href="#ic-globe"/></svg> Reading List</a>
+                        <a class="mini-link" href="https://github.com/Mahanth-Maha/Unlearn" target="_blank" rel="noreferrer"><svg><use href="#ic-github"/></svg> Repo</a>
+                    </div>
+                    <ul>
+                        <li>Proposed <strong>LASER</strong> (Layer-Aware Selective Erasure via Residual editing), a <strong>zero-shot</strong>, <strong>data-free</strong> method that erases a whole class from a trained ViT with <strong>low-rank (LoRA) residual edits</strong>, without access to any training, forget or retain data.</li>
+                        <li>Made it <strong>layer-aware</strong>: scored candidate layers by forget accuracy, retain accuracy and <strong>membership-inference (MIA)</strong> AUC, then searched for the best set of up to 3 layers; a single-layer edit erases a class in 32 min (560× faster than retraining).</li>
+                        <li>Drove <strong>forget accuracy to 0%</strong> on ImageNet-1k with ViT-B/16 at only a <strong>0.19 pp</strong> retain-accuracy drop, in a median 2.2 h per deletion on one GPU, <strong>136× faster</strong> than retraining (105–171× across classes), with a mean MIA AUC of 0.30.</li>
+                        <li>Worked unchanged on 6 ViT/DeiT models (6M–307M params); matched data-dependent methods (SCRUB, SalUn) on retain accuracy while running <strong>60–140×</strong> faster. <span class="note-tag">(NeurIPS 2026 submission, withdrawn)</span></li>
+                    </ul>
+                </div>
+            </details>
+
+            <!-- ReflectLM-1.5B -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo icon-badge"><svg><use href="#ic-wrench"/></svg></div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <span class="card-title">ReflectLM-1.5B: Tool-Calling Small LLM</span>
+                                <span class="type-badge">Personal Project</span>
+                            </div>
+                            <div class="card-subtitle">Qwen2.5-1.5B-Instruct SFT · BFCL non-live AST 83.9 → 87.4</div>
+                        </div>
+                        <div class="card-right">
+                            <span class="date-pill">Jul 2026 – Dec 2026</span>
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <div class="card-links">
+                        <a class="mini-link" href="https://github.com/Mahanth-Maha/ReflectLM" target="_blank" rel="noreferrer"><svg><use href="#ic-github"/></svg> Code</a>
+                        <a class="mini-link" href="https://huggingface.co/myalla/ReflectLM-1.5B" target="_blank" rel="noreferrer"><svg><use href="#ic-cube"/></svg> Model (HF)</a>
+                    </div>
+                    <ul>
+                        <li>Fine-tuned <strong>Qwen2.5-1.5B-Instruct</strong> into a <strong>tool-calling</strong> base for <strong>agentic AI</strong>, using a <strong>214K-example SFT</strong> mix: synthetic dialogues from a Qwen2.5-14B teacher on <strong>4 GPUs with vLLM</strong>, APIGen calls with reasoning traces and no-tool negatives.</li>
+                        <li><strong>Benchmarked</strong> it against the stock model: <strong>BFCL</strong> non-live AST rose from 83.9 to <strong>87.4</strong> (<strong>22% fewer errors</strong>, 26% fewer on parallel calls) and NexusRaven exact call match from 50.3 to 53.1; released the model and its benchmark results on <strong>Hugging Face</strong>.</li>
+                        <li>Building a <strong>ReAct-style agent</strong> on the fine-tuned model with an OpenAI-compatible API and real tools (weather, geocoding, Wikipedia, arXiv), one tool call per turn with private reasoning; multi-agent and RAG versions are planned next.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <!-- LoRA Qwen2.5-7B -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo icon-badge"><svg><use href="#ic-brain"/></svg></div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <span class="card-title">LoRA Fine-Tuning of Qwen2.5-7B for Python Code Generation</span>
+                                <span class="type-badge">Personal Project</span>
+                            </div>
+                            <div class="card-subtitle">PEFT LoRA &amp; QLoRA (NF4) sweep · 90% execution success</div>
+                        </div>
+                        <div class="card-right">
+                            <span class="date-pill">Sep 2025 – Oct 2025</span>
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <div class="card-links">
+                        <a class="mini-link" href="https://github.com/Mahanth-Maha/GenAI" target="_blank" rel="noreferrer"><svg><use href="#ic-github"/></svg> Code</a>
+                        <a class="mini-link" href="https://mahanthyalla.in/GenAI/" target="_blank" rel="noreferrer"><svg><use href="#ic-globe"/></svg> Project Page</a>
+                        <a class="mini-link" href="https://mahanthyalla.in/GenAI/notebooks/results/LoRA_Python_code_FT_Report.pdf" target="_blank" rel="noreferrer"><svg><use href="#ic-file"/></svg> Report</a>
+                    </div>
+                    <ul>
+                        <li>Fine-tuned <strong>Qwen2.5-7B</strong> for Python code generation with <strong>PEFT LoRA</strong>, using <strong>QLoRA (NF4)</strong> for memory-bound runs, and swept 50+ rank and alpha configurations scored on code similarity and <strong>execution success</strong> of the generated programs.</li>
+                        <li>Best configuration was r=8, α=16, with <strong>90% execution success</strong> and 30.9 BLEU on held-out Python tasks.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <!-- Image Captioning -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo icon-badge"><svg><use href="#ic-image"/></svg></div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <span class="card-title">Image Captioning with Vision Transformers from Scratch</span>
+                                <span class="type-badge">Personal Project</span>
+                            </div>
+                            <div class="card-subtitle">ViT / DeiT / Swin / PVT encoders + GPT decoder · PyTorch DDP</div>
+                        </div>
+                        <div class="card-right">
+                            <span class="date-pill">Aug 2025 – Oct 2025</span>
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <div class="card-links">
+                        <a class="mini-link" href="https://github.com/Mahanth-Maha/image-captioning-ViT-GPT" target="_blank" rel="noreferrer"><svg><use href="#ic-github"/></svg> Code</a>
+                        <a class="mini-link" href="https://mahanthyalla.in/image-captioning-ViT-GPT/" target="_blank" rel="noreferrer"><svg><use href="#ic-globe"/></svg> Project Page</a>
+                    </div>
+                    <ul>
+                        <li>Built ViT, DeiT, Swin and PVT encoders with a GPT-style decoder from scratch (SwiGLU, FlashAttention, RMSNorm, RoPE), and trained them on MS-COCO captions with <strong>multi-GPU PyTorch DDP</strong>, gradient accumulation and gradient checkpointing.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <!-- Zero-Shot CNN Unlearning -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo icon-badge"><svg><use href="#ic-shield"/></svg></div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <span class="card-title">Zero-Shot Class Unlearning in CNNs</span>
+                                <span class="type-badge">Course Project</span>
+                            </div>
+                            <div class="card-subtitle">Class impressions &amp; tail-layer differential loss · LeNet-5 to ResNet-50</div>
+                        </div>
+                        <div class="card-right">
+                            <span class="date-pill">Feb 2025 – May 2025</span>
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <div class="card-links">
+                        <a class="mini-link" href="https://github.com/Mahanth-Maha/ZeroShotUnlearning" target="_blank" rel="noreferrer"><svg><use href="#ic-github"/></svg> Code</a>
+                        <a class="mini-link" href="https://mahanthyalla.in/ZeroShotUnlearning/" target="_blank" rel="noreferrer"><svg><use href="#ic-globe"/></svg> Project Page</a>
+                        <a class="mini-link" href="https://mahanthyalla.in/ZeroShotUnlearning/WhitePaper_ZeroShotUnlearning.pdf" target="_blank" rel="noreferrer"><svg><use href="#ic-file"/></svg> Report</a>
+                    </div>
+                    <ul>
+                        <li>Removed chosen classes from trained CNNs (LeNet-5 up to ResNet-50, MNIST up to ImageNet) without the original data, using <strong>class impressions</strong> and a tail-layer differential loss: 0% forget accuracy with little impact on the other classes.</li>
+                    </ul>
+                </div>
+            </details>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section class="cv-section" id="skills">
+            <h2 class="section-heading"><svg><use href="#ic-layers"/></svg> Technical Skills</h2>
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo icon-badge"><svg><use href="#ic-wrench"/></svg></div>
+                        <div class="card-meta">
+                            <div class="card-title">Core Stack &amp; Infrastructure</div>
+                            <div class="card-subtitle">Languages, ML/DL frameworks, distributed training, inference &amp; agentic AI</div>
+                        </div>
+                        <div class="card-right">
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body no-indent">
+                    <table class="skills-table">
+                        <tbody>
+                            <tr>
+                                <th>Languages &amp; tools</th>
+                                <td><div class="chip-list"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">C</span><span class="chip">SQL</span><span class="chip">Bash</span><span class="chip">Linux</span><span class="chip">Git</span><span class="chip">Docker</span><span class="chip">Kubernetes (K8s)</span><span class="chip">WandB</span><span class="chip">LaTeX</span></div></td>
+                            </tr>
+                            <tr>
+                                <th>Libraries</th>
+                                <td><div class="chip-list"><span class="chip">NumPy</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">NLTK</span><span class="chip">OpenCV</span><span class="chip">PyTorch</span><span class="chip">Hugging Face (transformers, datasets)</span><span class="chip">PEFT</span><span class="chip">TRL</span></div></td>
+                            </tr>
+                            <tr>
+                                <th>Machine learning</th>
+                                <td><div class="chip-list"><span class="chip">Linear &amp; logistic regression</span><span class="chip">SVM</span><span class="chip">Decision trees</span><span class="chip">Bagging &amp; boosting</span><span class="chip">k-NN</span><span class="chip">Naive Bayes</span><span class="chip">k-means</span></div></td>
+                            </tr>
+                            <tr>
+                                <th>Deep learning</th>
+                                <td><div class="chip-list"><span class="chip">CNNs</span><span class="chip">Transformers</span><span class="chip">ViT</span><span class="chip">Attention variants</span><span class="chip">Backpropagation &amp; autograd</span><span class="chip">Scaling laws</span></div></td>
+                            </tr>
+                            <tr>
+                                <th>Training</th>
+                                <td><div class="chip-list"><span class="chip">SFT</span><span class="chip">GRPO</span><span class="chip">Distributed data parallel (DDP)</span><span class="chip">Mixed precision</span><span class="chip">SGD / Adam / AdamW</span><span class="chip">Model compression</span></div></td>
+                            </tr>
+                            <tr>
+                                <th>Inference</th>
+                                <td><div class="chip-list"><span class="chip">LLM inference optimization</span><span class="chip">vLLM</span><span class="chip">SGLang</span><span class="chip">Batching</span><span class="chip">KV caching</span><span class="chip">Throughput &amp; latency profiling</span></div></td>
+                            </tr>
+                            <tr>
+                                <th>Agentic AI</th>
+                                <td><div class="chip-list"><span class="chip">Tool use</span><span class="chip">ReAct agents</span><span class="chip">MCP</span><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">Embeddings</span><span class="chip">FAISS</span><span class="chip">Synthetic data generation</span></div></td>
+                            </tr>
+                            <tr>
+                                <th>Platforms</th>
+                                <td><div class="chip-list"><span class="chip">NVIDIA (CUDA)</span><span class="chip">AMD (ROCm)</span><span class="chip">Cerebras inference endpoints</span><span class="chip">Databricks (Delta Lake)</span></div></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+
+            <!-- Implemented From Scratch -->
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo icon-badge"><svg><use href="#ic-cpu"/></svg></div>
+                        <div class="card-meta">
+                            <div class="card-title">Implemented From Scratch</div>
+                            <div class="card-subtitle">First-principles autograd, architectures, optimisers &amp; classical ML</div>
+                        </div>
+                        <div class="card-right">
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body no-indent">
+                    <table class="skills-table">
+                        <tbody>
+                            <tr>
+                                <th>Deep learning</th>
+                                <td><div class="chip-list"><span class="chip"><a href="https://github.com/Mahanth-Maha/DeepLearn/tree/main/auto_gradient" target="_blank" rel="noreferrer">Autograd (Code)</a></span><span class="chip">Causal / Cross / MHA / GQA Attention</span><span class="chip">RoPE</span><span class="chip">RMSNorm</span><span class="chip">SwiGLU</span><span class="chip">LoRA</span></div></td>
+                            </tr>
+                            <tr>
+                                <th>Models</th>
+                                <td><div class="chip-list"><span class="chip"><a href="https://github.com/Mahanth-Maha/DeepLearn/tree/main/Models_for_images" target="_blank" rel="noreferrer">MLP &amp; CNN in NumPy (Code)</a></span><span class="chip">Transformer LMs</span><span class="chip">ViT</span><span class="chip">Swin</span><span class="chip">DeiT</span></div></td>
+                            </tr>
+                            <tr>
+                                <th>Optimisers &amp; ML</th>
+                                <td><div class="chip-list"><span class="chip">SGD</span><span class="chip">RMSprop</span><span class="chip">Adam</span><span class="chip">AdamW</span><span class="chip"><a href="https://github.com/Mahanth-Maha/BasicML/tree/main/MahaML" target="_blank" rel="noreferrer">Linear/Logistic Reg, SVM, K-means (Code)</a></span></div></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+        </section>
+
+        <!-- Achievements Section -->
+        <section class="cv-section" id="achievements">
+            <h2 class="section-heading"><svg><use href="#ic-trophy"/></svg> Achievements</h2>
+            <details class="cv-card" open>
+                <summary>
+                    <div class="card-header-grid">
+                        <div class="card-logo icon-badge"><svg><use href="#ic-trophy"/></svg></div>
+                        <div class="card-meta">
+                            <div class="card-title">Ranks, Hackathons &amp; Academic Highlights</div>
+                            <div class="card-subtitle">GATE AIR 24 · Hackathons · IISc Coursework</div>
+                        </div>
+                        <div class="card-right">
+                            <svg class="chevron"><use href="#ic-chevron"/></svg>
+                        </div>
+                    </div>
+                    <svg class="mobile-chevron"><use href="#ic-chevron"/></svg>
+                </summary>
+                <div class="card-body">
+                    <ul>
+                        <li><strong>All India Rank 24</strong> in GATE CSE 2024 (99.98 percentile) and <strong>AIR 186</strong> in GATE CSE 2023; <strong>AIR 724</strong> in GATE DA 2024.</li>
+                        <li><strong>AMD AI Premier League 2025</strong> (<a href="https://github.com/Mahanth-Maha/AMD-AI-Hackathon" target="_blank" rel="noreferrer">Code</a>, team of 3): fine-tuned Qwen3-4B question and answer agents with <strong>LoRA SFT</strong> and <strong>GRPO</strong> on ~1.4K synthetic logic puzzles, with rewards for answer format and correctness, for a head-to-head arena.</li>
+                        <li><strong>Databricks Hackathon 2026</strong> (<a href="https://github.com/Mahanth-Maha/DataBricks_Hackathon_2K26" target="_blank" rel="noreferrer">Code</a>): built Nyaya Deepam, a multilingual legal assistant for Indian criminal law.</li>
+                        <li>Achieved an <strong>A+</strong> in Deep Learning for Computer Vision (DLCV) at IISc Bengaluru.</li>
+                    </ul>
+                </div>
+            </details>
+        </section>
+
     </main>
 
     <script src="script.js"></script>

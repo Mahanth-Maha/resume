@@ -33,7 +33,7 @@ Machine Learning Engineer · M.Tech (AI), IISc Bengaluru
 
 ### Education
 
-**Indian Institute of Science (IISc)**, M.Tech in Artificial Intelligence | Bengaluru — CGPA 8.6/10 (Distinction) _2024 – 2026_
+**Indian Institute of Science (IISc)**, M.Tech in Artificial Intelligence | Bengaluru — CGPA 8.6/10 _2024 – 2026_
 
 **JNTUA College of Engineering**, B.Tech in Computer Science | Ananthapuramu — CGPA 8.5/10 _2019 – 2023_
 
@@ -96,4 +96,4 @@ Machine Learning Engineer · M.Tech (AI), IISc Bengaluru
 - **All India Rank 24** in GATE CSE 2024 (99.98 percentile) and **AIR 186** in GATE CSE 2023; **AIR 724** in GATE DA 2024.
 - **AMD AI Premier League 2025** [[Code](https://github.com/Mahanth-Maha/AMD-AI-Hackathon)] (team of 3): fine-tuned Qwen3-4B question and answer agents with **LoRA SFT** and **GRPO** on ~1.4K synthetic logic puzzles, with rewards for answer format and correctness, for a head-to-head arena.
 - **Databricks Hackathon 2026** [[Code](https://github.com/Mahanth-Maha/DataBricks_Hackathon_2K26)]: built Nyaya Deepam, a multilingual legal assistant for Indian criminal law.
-- M.Tech (AI) with **Distinction** (CGPA 8.6/10) from IISc Bengaluru and an **A+** in Deep Learning for Computer Vision (DLCV).
+- Achieved an **A+** in Deep Learning for Computer Vision (DLCV) at IISc Bengaluru.
